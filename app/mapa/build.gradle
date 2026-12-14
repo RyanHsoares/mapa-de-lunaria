@@ -1,0 +1,43 @@
+plugins {
+    id 'com.android.application'
+}
+
+def numero = (System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()
+
+android {
+    namespace 'io.github.ryanhsoares.mapadelunaria'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'io.github.ryanhsoares.mapadelunaria'
+        minSdk 26
+        targetSdk 35
+        versionCode numero
+        versionName "1.0.${numero}"
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('../chave/debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.core:core:1.13.1'
+}

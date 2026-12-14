@@ -9,6 +9,8 @@ A cidade fica numa enseada cercada por mata e colinas: um farol no penhasco, o p
 - **No navegador:** pelo GitHub Pages deste repositório.
 - **No computador:** baixe o repositório e abra o `index.html`. Precisa de internet, porque o Three.js vem de uma CDN.
 
+- **No celular Android:** baixe o `Mapa-de-Lunaria.apk` na página Releases do repositório. O app abre em tela cheia e funciona sem internet. Detalhes em [app/LEIA-ME.md](app/LEIA-ME.md).
+
 Funciona no celular e no computador.
 
 ## O que dá para fazer
@@ -29,6 +31,7 @@ Lunaria também guarda alguns segredos. Fica para quem explorar.
 - JavaScript puro, sem etapa de build
 - [Three.js](https://threejs.org/) r128
 - Sons gerados no próprio código
+- App Android: WebView nativo em Java, compilado pelo GitHub Actions
 
 ## Estrutura
 
@@ -41,4 +44,5 @@ js/mundo.js     traçado da cidade
 js/geo.js       relevo e terreno
 js/modelos.js   modelos 3D dos prédios, trens e barcos
 js/cena3d.js    cena, câmera, céu, mar e animações
+app/            app Android
 ```

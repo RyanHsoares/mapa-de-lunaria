@@ -1,0 +1,6 @@
+.gradle/
+build/
+local.properties
+mapa/build/
+mapa/src/main/assets/
+*.apk
