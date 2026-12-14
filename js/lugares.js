@@ -18,7 +18,7 @@
       boato: 'Seja bem-vinda, vizinha. Em Lunaria a gente cumprimenta. Perguntar, a gente deixa para depois.'
     },
     praia: {
-      nome: 'Praia da Enseada',
+      nome: 'Praia do Ocaso',
       desc: 'Areia clara na curva da enseada, com pedras escuras aqui e ali. A faixa de areia cresce e encolhe com a maré.',
       boato: 'Se a maré levar alguma coisa sua, deixe ir. Correr atrás da maré nunca deu certo para ninguém.'
     },
