@@ -68,7 +68,7 @@
       boato: 'A Gazeta publica tudo o que acontece na cidade. O resto, ela deixa para mim.'
     },
     cinema: {
-      nome: 'Cine Éden',
+      nome: 'Cine Odeon',
       desc: 'Filmes mudos com pianista ao vivo e um letreiro de lâmpadas na fachada. A última sessão termina antes do sino das nove.',
       boato: 'A sessão da meia-noite foi cancelada há anos. Ninguém lembra por quê, e ninguém pede para voltar.'
     },
